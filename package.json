@@ -1,0 +1,11 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "Simple command line to-do list",
+  "main": "todo.js",
+  "scripts": {
+    "start": "node todo.js"
+  },
+  "author": "civenshrestha-dev",
+  "license": "MIT"
+}

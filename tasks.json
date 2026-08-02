@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "title": "Finish C++ homework",
+        "completed": true,
+        "createdAt": "8/2/2026, 4:32:03 PM"
+    },
+    {
+        "id": 2,
+        "title": "Study for exam",
+        "completed": false,
+        "createdAt": "8/2/2026, 4:32:11 PM"
+    }
+]
